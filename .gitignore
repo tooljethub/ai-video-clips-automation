@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+recordings/
+renders/
+clip-plan.json
+.DS_Store

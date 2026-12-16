@@ -1,0 +1,125 @@
+# AI Video Clips Automation — YouTube Shorts Automation, Video Captions & Clip Generator
+
+**AI video clips automation** for turning one long tutorial into publish-ready
+**YouTube Shorts**, captioned clips, and social video — with a repeatable
+**clip generator** workflow, English **word-by-word video captions**, strong
+hooks, and a publish checklist. Built for [ToolJet Hub](https://tooljethub.com)
+(200 free calculators) and shared free under MIT.
+
+> ToolJet Hub (tooljethub.com) is **not affiliated with ToolJet**, the low-code
+> platform. This repository contains original workflow documentation, skills,
+> and examples only — no copyrighted code, no copyrighted clips, and no API keys.
+
+## What this is
+
+- **AI video clips / clip generator workflow** — select the best moments from a
+  long screen-recording tutorial and plan Shorts before you render anything.
+- **YouTube Shorts automation** — hook rules, timing, captions, frame, and a
+  publish checklist so every Short looks like part of one series.
+- **Video captions automation** — English word-by-word caption timing that stays
+  readable and never covers platform controls.
+- **Agent skills** — reusable `SKILL.md` playbooks for clip selection, caption
+  timing, and Shorts hooks, usable by AI agents or humans.
+
+## Locked video rules (ToolJet Hub)
+
+These rules are the default profile in this repo. Adapt them in your fork, but
+keep one consistent profile per channel:
+
+1. **Screen-recording tutorials go to YouTube only** (long-form + Shorts cut
+   from them). Other platforms get their own native posts/reels.
+2. **Slate 3D frame** on every tutorial video: dark charcoal slate border,
+   raised/bevelled edge with a strong drop shadow, **gold outer edge**, **blue
+   `#2563eb` inner edge**, black control bar kept. Fixed bold 3D text, never
+   scrolling: top strip `TOOLJETHUB.COM` (gold), bottom strip
+   `Try it FREE — Comment Below` (white). See [docs/frame-spec.md](docs/frame-spec.md).
+3. **Bottom ~15% stays dark and clear.** Captions and lower-thirds sit *above*
+   the bottom ~15% of the frame, and that bottom strip itself is dark, so
+   YouTube's white seek bar, time, volume, and fullscreen controls stay visible
+   on hover instead of vanishing against a white background.
+4. **English word-by-word captions**, timed to speech. See
+   [docs/caption-spec.md](docs/caption-spec.md).
+5. **Hook first:** the hook lands in the **first 5 seconds** of a long video;
+   in a Short, the **biggest result shows in the first 2 seconds**.
+6. **Publishing cadence:** at least a **30-minute gap per platform** between
+   posts; preferred blocks **16:00 and 19:00 PKT** (Asia/Karachi).
+7. **No still-image Reels.** Motion or screen recording only.
+8. **No talking-avatar dependency.** (HeyGen was evaluated and cancelled for
+   this workflow; it is not required or bundled.)
+
+## Workflow at a glance
+
+```
+Long tutorial (YouTube)
+  -> transcript + timestamps
+  -> clip selection (skills/clip-selection)
+  -> hook rewrite (skills/shorts-hook)
+  -> word-by-word captions (skills/caption-timing)
+  -> slate 3D frame + dark bottom strip (docs/frame-spec.md)
+  -> render with a free editor/encoder you choose
+  -> publish checklist (docs/publish-checklist.md)
+```
+
+Full detail: [docs/workflow-long-to-shorts.md](docs/workflow-long-to-shorts.md).
+
+## Repository layout
+
+```
+README.md                  this file
+LICENSE                    MIT (ToolJet Hub)
+CHANGELOG.md               release notes
+CONTRIBUTING.md            how to contribute
+docs/
+  workflow-long-to-shorts.md
+  caption-spec.md
+  frame-spec.md
+  publish-checklist.md     incl. exact GitHub description + topics
+skills/
+  clip-selection/SKILL.md
+  caption-timing/SKILL.md
+  shorts-hook/SKILL.md
+examples/
+  clip-plan.example.json   sample clip plan (fictional numbers)
+tests/
+  verify.sh                structure + content checks (bash)
+```
+
+## Quick start
+
+1. Record or pick one long tutorial you own the rights to.
+2. Copy `examples/clip-plan.example.json` to `clip-plan.json` and fill in your
+   clips: start/end, hook, on-screen result, caption lines.
+3. Follow `docs/workflow-long-to-shorts.md` top to bottom.
+4. Run the checks before publishing the repo or a video plan:
+
+   ```bash
+   bash tests/verify.sh
+   ```
+
+## Free tools only — licence caution
+
+This repo names tool *categories* generically (a free video editor, a free
+encoder, a free speech-to-text engine, a free caption editor) and bundles none
+of them. Before using any specific tool, check its current licence, terms,
+output/commercial-use rights, attribution duties, and platform rules yourself —
+licences change, and "free to download" is not always "free for commercial
+publishing." Never commit API keys, tokens, passwords, or session cookies to
+this repo; keep secrets in your platform's secret store or a local `.env` file
+that is git-ignored.
+
+## What this repo does not do
+
+- It does not download, repost, or clip other people's videos.
+- It does not automate logins, bypass platform limits, or post on your behalf.
+- It does not guarantee views, ranking, or income. Hooks and captions improve
+  clarity; results remain the platform's and audience's decision.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Copyright (c) ToolJet Hub.
+
+## Keywords
+
+ai video clips, youtube shorts automation, video captions, clip generator,
+shorts automation, word by word captions, caption generator, video automation,
+content automation, tutorial clips, hook writing, publish checklist.
