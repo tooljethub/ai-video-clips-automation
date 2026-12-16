@@ -20,3 +20,6 @@ Format follows Keep a Changelog; versions follow Semantic Versioning.
 - Example clip plan JSON with fictional numbers.
 - `tests/verify.sh` structure and content checks.
 - MIT licence (ToolJet Hub). No copyrighted code/clips, no API keys.
+
+## 2026-12-16
+Issue templates (bug/feature/config) and SVG social-preview/demo assets added.
