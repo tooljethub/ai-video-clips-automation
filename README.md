@@ -4,7 +4,7 @@
 **YouTube Shorts**, captioned clips, and social video — with a repeatable
 **clip generator** workflow, English **word-by-word video captions**, strong
 hooks, and a publish checklist. Built for [ToolJet Hub](https://tooljethub.com)
-(200 free calculators) and shared free under MIT.
+(200+ free calculators) and shared free under MIT.
 
 > ToolJet Hub (tooljethub.com) is **not affiliated with ToolJet**, the low-code
 > platform. This repository contains original workflow documentation, skills,
@@ -127,11 +127,15 @@ MIT — see [LICENSE](LICENSE). Copyright (c) ToolJet Hub.
 
 ai video clips, youtube shorts automation, video captions, clip generator,
 shorts automation, word by word captions, caption generator, video automation,
-content automation, tutorial clips, hook writing, publish checklist.
+content automation, tutorial clips, hook writing, publish checklist, youtube seo,
+video seo, channel seo audit, answer-first video, question chapters, key moments,
+video sitemap, thumbnail ctr, title thumbnail a b test, vidiq score, competitor
+title research, engaged views, reels safe zone, pinterest video pin seo, routing chain.
 
 - Series production method: docs/series-production-method.md
 
 - Faceless skills library: [docs/faceless-skills-library.md](docs/faceless-skills-library.md)
+- Video 34 tricks + channel SEO/AEO/GEO: [docs/video-34-tricks-channel-seo-aeo-geo-2026-12-20.md](docs/video-34-tricks-channel-seo-aeo-geo-2026-12-20.md)
 
 ## For AI Agents
 
@@ -162,4 +166,4 @@ Keywords people search for: AI video generator, YouTube Shorts automation, facel
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)

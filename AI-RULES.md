@@ -39,7 +39,7 @@
 Every task ends with a short honest report: what was done, exact counts (done / total / remaining), what was verified live, what is blocked and why, files changed. Report each verified batch as it completes — never only at the end of a phase.
 
 ## 6. Website rules (tooljethub.com)
-- The tool suite is fixed at 200 tools in 12 categories. No new tools, additions or swaps unless the owner orders one.
+- The tool suite is 200+ tools in 12 categories (public wording stays "200+" until the owner fixes a final number). Add researched tools only on owner order; remove/swap only a proven useless/unrankable tool.
 - Every tool: live recompute, pre-filled verified worked example, charts where useful, searchable country selector where relevant, no country name in tool name/slug/title, country-adaptive currency for money tools only, daily-moving prices are user-entered (never hard-code a "today's rate").
 - One primary keyword = one page. One FAQ block per page (8 FAQs). One canonical URL per tool — check duplicates before creating or referencing a page.
 - Calculator pages are not products: WebApplication/SoftwareApplication + FAQ + Breadcrumb schema; never Product schema and never an "offers" price-0 block.
@@ -125,3 +125,44 @@ done/verified/remaining report, never count-only completion.
 - Four named practices, always checked: scaled content abuse (no bulk thin/AI pages without unique value; every page a real tool/article with worked example), link spam (never paid/package/swap links; legitimate free backlinks + disclosure only), doorway abuse (one keyword = one page, no city/country-swapped or funnel pages), expired domain abuse (never buy/repurpose expired domains for ranking).
 - Also check the full spam-policy list (cloaking, hacked content, hidden text, keyword stuffing, site reputation abuse, sneaky redirects, thin affiliation, user-generated spam) plus GSC Manual actions/Security issues.
 - Fix safe issues immediately (backup, one writer, purge, live verify); destructive changes need GSC/Semrush evidence + owner approval; never touch a performing page. Update repository + website when Google changes a policy, push and verify. Report exact counts, never guarantee ranking.
+
+## 17. Video 34 tricks + keywords (locked, owner order 2026-12-20)
+All 34 owner-selected tricks are locked with keywords in
+docs/video-34-tricks-channel-seo-aeo-geo-2026-12-20.md: Google 1-19
+(question chapters, answer-first description, spoken+on-screen keyword,
+tags deprioritised, title/thumbnail A/B test, VideoObject Clip schema,
+visible transcript, video sitemap, hand-checked caption numbers, Engaged
+Views / Viewed-vs-Swiped-Away, loop-first Shorts, first frame = thumbnail,
+one master per-platform caption/CTA, per-platform music licence, Pinterest
+tightest safe zone + fresh Pin variants + silent-autoplay first frame,
+Instagram share/save CTA, CTR x retention diagnosis) and YouTube 20-34
+(autocomplete demand check, Studio Search Terms, thumbnail 3 focus areas +
+1-second test, 3 packaging concepts before render, intro is packaging,
+visual change every few seconds, binary-question hook, Short = complete
+answer, quotable tool-name+formula line, answer-first long, specific
+low-competition question, real calculator demonstration, end-screen space
+planned in edit, Short -> long -> playlist -> pinned comment routing chain,
+manual review of AI clip suggestions). Keywords natural only, stuffing
+banned, one primary keyword = one video/page.
+
+## 18. Complete channel SEO/AEO/GEO optimisation (locked, owner order 2026-12-20)
+Any connected channel gets complete SEO + AEO + GEO as one surface: name/
+handle, profile, cover, about, links, playlists, community and every
+uploaded video. Before changing profile/cover show the owner 2-3
+professional samples and ask whether to change them; apply only the owner's
+selection. Ask what exactly to change / which things to optimise before
+editing live items. Check every uploaded video properly (title, description,
+tags, thumbnail present-or-add, chapters, captions, end screen, i-card,
+playlist, pinned comment, links, numbers matching tool/example). Research
+the same topic/niche and ranking competitor videos first; build title, tags
+and description from that research, weaving competitor search phrases into
+the description naturally as honest related-topic lines — never copied
+whole, never stuffed, never claiming uncovered topics. Lift the VidIQ (or
+equivalent) score as high as honestly possible; it is a guide, not a
+guarantee. Title/tags/description completely human-written, English only,
+exact tool URL. Report ranking/viral chances honestly (helping factors and
+which additions raise the chance) — never promise ranking/views/virality/
+income. No-stop rule: small parts, quality first, never stop until complete;
+on a limit report at once and auto-resume after reset from verified state.
+On completion test point-by-point live, fix + re-test gaps, then final
+report separating done / live-verified / still owed with exact counts.
