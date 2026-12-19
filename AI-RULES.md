@@ -119,3 +119,9 @@ keywords naturally in title/tags/description, full video structure,
 captions present/synced, exactly once per tool per platform with old
 copy deleted only after new verified. Per-item live verification,
 done/verified/remaining report, never count-only completion.
+
+## 16. Strict rule — Google update watch & spam policies (mandatory, every audit)
+- Every daily audit and website check must check the Google Search Status Dashboard + Search Central changelog for new/running updates (core/spam/Discover), record what Google actually said, and check the site for the mistakes targeted. Full method: `docs/google-update-spam-policies-strict-rule.md` in the SEO repositories.
+- Four named practices, always checked: scaled content abuse (no bulk thin/AI pages without unique value; every page a real tool/article with worked example), link spam (never paid/package/swap links; legitimate free backlinks + disclosure only), doorway abuse (one keyword = one page, no city/country-swapped or funnel pages), expired domain abuse (never buy/repurpose expired domains for ranking).
+- Also check the full spam-policy list (cloaking, hacked content, hidden text, keyword stuffing, site reputation abuse, sneaky redirects, thin affiliation, user-generated spam) plus GSC Manual actions/Security issues.
+- Fix safe issues immediately (backup, one writer, purge, live verify); destructive changes need GSC/Semrush evidence + owner approval; never touch a performing page. Update repository + website when Google changes a policy, push and verify. Report exact counts, never guarantee ranking.
