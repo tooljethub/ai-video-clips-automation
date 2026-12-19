@@ -74,10 +74,15 @@ docs/
   caption-spec.md
   frame-spec.md
   publish-checklist.md     incl. exact GitHub description + topics
+  thumbnail-rotation-audit-2026-12-19.md
 skills/
   clip-selection/SKILL.md
   caption-timing/SKILL.md
   shorts-hook/SKILL.md
+  stickman-shorts/ cartoon-stories/ carousel-hooks/
+  faceless-longform/ editing-judgment-qa/
+  locked-character-generative/ topic-to-shorts-pipeline/
+  analytics-learning-loop/ channel-clone/
 examples/
   clip-plan.example.json   sample clip plan (fictional numbers)
 tests/
@@ -123,3 +128,11 @@ MIT — see [LICENSE](LICENSE). Copyright (c) ToolJet Hub.
 ai video clips, youtube shorts automation, video captions, clip generator,
 shorts automation, word by word captions, caption generator, video automation,
 content automation, tutorial clips, hook writing, publish checklist.
+
+- Series production method: docs/series-production-method.md
+
+- Faceless skills library: [docs/faceless-skills-library.md](docs/faceless-skills-library.md)
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
