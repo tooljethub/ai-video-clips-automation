@@ -51,3 +51,24 @@ ai-video-generator
 - [ ] Free tools named generically with a licence caution; none bundled.
 - [ ] Owner has approved creating the remote — this checklist alone is not
       approval to publish.
+
+
+## Packaging gate (live + new videos, added 2026-12-18)
+- [ ] Keyword + verified-number title, selected thumbnail (ToolJet: Sample C)
+- [ ] Hook result/surprise first 2s (Short) / 5s (long)
+- [ ] Big bold English captions, above bottom UI zone
+- [ ] Description exact URL, chapters, hashtags, comment question
+- [ ] Playlist, i-card, end screen, pinned comment
+- [ ] Short Related -> exact long; carousel repurpose where fit
+- [ ] Originality check: not template-identical to previous upload
+
+## Mistake-fix testing gate (strict, 2026-12-19)
+Full ledger: docs/mistake-fix-testing-ledger.md. Every owner-caught
+mistake + fix joins this gate the same day. Before publish, on the
+FINAL file: voice mean_volume > -22 dB after music mix; low background
+music present; safe zones (Reels text above 78%, bottom 22% dark;
+longs captions above bottom 15%, dark strip); guide + cursor readable;
+numbers match everywhere; thumbnail unique/hook/contrast/320px/object;
+title unique + keywords; structure complete; captions synced; exactly
+once per tool per platform, old deleted only after new verified.
+Local-ready is never reported as live-fixed.

@@ -101,3 +101,21 @@ Every task ends with a short honest report: what was done, exact counts (done / 
 - Before any new article: 3-5 live SERP competitors, gap matrix (topics, depth, examples, FAQ, schema, links, E-E-A-T, freshness), pick the easy gap we can genuinely beat with better value — never copy competitor text/titles whole; one primary keyword = one page.
 - Apply missing beneficial tricks: CTR title/meta tests with 7-10 day re-measure, direct AEO answers, citable GEO facts, orphan/internal-link fixes, refresh before new, index-coverage fixes, visible=schema, mobile/CWV, honest comparison tables, tool+article+video linking.
 - Report filters used, queries/gaps found-selected-changed-owed with exact counts; GSC blocked = unverified, never invent numbers, never guarantee ranking/traffic/income.
+
+## 15. Mistake → fix → testing (strict, owner order 2026-12-19)
+Every mistake the owner catches and gets fixed is added the same day to
+the rules AND to testing: full ledger + pre-publish test gate in
+docs/mistake-fix-testing-ledger.md. A fix is done only when the
+live/scheduled copy itself is replaced and verified — a fixed local
+file is "ready", never reported as "fixed live". Gate highlights:
+voice mean_volume > -22 dB on final file after music mix (silent =
+block), low own/licensed background music in every long + Short/Reel,
+Shorts/Reels text above 78% height with bottom 22% dark overlay-safe
+zone, longs captions above bottom 15% with dark bottom strip, screen
+guide with browser bar + cursor readable at phone size, numbers match
+speech/screen/thumbnail/title/tool, thumbnail unique + hook + contrast
++ 320px + tool-specific shuffled object, title style unique with
+keywords naturally in title/tags/description, full video structure,
+captions present/synced, exactly once per tool per platform with old
+copy deleted only after new verified. Per-item live verification,
+done/verified/remaining report, never count-only completion.
