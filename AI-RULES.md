@@ -166,3 +166,9 @@ income. No-stop rule: small parts, quality first, never stop until complete;
 on a limit report at once and auto-resume after reset from verified state.
 On completion test point-by-point live, fix + re-test gaps, then final
 report separating done / live-verified / still owed with exact counts.
+
+## 19. Agent/subagent division, no-stop, testing & final complete report (owner order 2026-12-20)
+- Main roles (agents): Coordinator, Technical SEO, On-page SEO, Off-page SEO, AEO, GEO, Console & hosting (Google Search Console / Bing Webmaster / Hostinger / WordPress), Professional testing. Each agent splits its surface into small parts with its own subagent per part — as many subagents as parts; one writer at a time on shared files. Full division table: `docs/agent-subagent-division-no-stop-testing-2026-12-20.md`.
+- Work never stops before completion: on limit/block report immediately where it stopped, keep other parts moving, auto-resume from verified state after reset without being asked; never invent a stop cause. Quality first, small verified steps, keywords natural (stuffing banned).
+- Every run removes errors across Search Console, Hostinger, Bing Webmaster and WordPress, and fully optimises technical + on-page + off-page SEO + AEO + GEO (backup first, one writer, purge, live-verify; destructive changes need evidence + owner approval; ranking is Google's decision, never guaranteed).
+- Professional testing agent (independent of the builders) checks point by point live, desktop + mobile; every gap fixed + re-tested; only then the final complete report: what was missing, what was changed, what was broken, what was fixed, console/hosting/WordPress errors removed with exact counts, and done / live-verified / still-owed kept separate. Owner-caught mistakes enter rules + testing the same day.
