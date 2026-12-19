@@ -168,4 +168,6 @@ Keywords people search for: AI video generator, YouTube Shorts automation, facel
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
+Testing loop: [nonstop work, testing loop & user-language reporting](docs/nonstop-testing-loop-user-language-2026-12-20.md) — check/fix/check until complete, final report only when complete, owner updates in the user's language (Roman Urdu).
+
 Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
