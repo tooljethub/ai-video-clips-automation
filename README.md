@@ -20,6 +20,7 @@ hooks, and a publish checklist. Built for [ToolJet Hub](https://tooljethub.com)
   readable and never covers platform controls.
 - **Agent skills** — reusable `SKILL.md` playbooks for clip selection, caption
   timing, and Shorts hooks, usable by AI agents or humans.
+- **Scope first: one video or full channel?** — [skills/video-or-channel-scope](skills/video-or-channel-scope/SKILL.md): detect the user's language, show two options (A one video / B full channel SEO/AEO/GEO) with a recommendation, user selects the video title, then work starts.
 
 ## Locked video rules (ToolJet Hub)
 
@@ -82,7 +83,7 @@ skills/
   stickman-shorts/ cartoon-stories/ carousel-hooks/
   faceless-longform/ editing-judgment-qa/
   locked-character-generative/ topic-to-shorts-pipeline/
-  analytics-learning-loop/ channel-clone/
+  analytics-learning-loop/ channel-clone/ video-or-channel-scope/
 examples/
   clip-plan.example.json   sample clip plan (fictional numbers)
 tests/
