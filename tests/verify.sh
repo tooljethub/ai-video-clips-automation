@@ -36,7 +36,7 @@ check_grep LICENSE "MIT License" "MIT licence"
 check_grep LICENSE "ToolJet Hub" "licence holder"
 
 # Skills have front matter name
-for s in clip-selection caption-timing shorts-hook; do
+for s in clip-selection caption-timing shorts-hook stickman-shorts cartoon-stories carousel-hooks faceless-longform editing-judgment-qa locked-character-generative topic-to-shorts-pipeline analytics-learning-loop channel-clone documentary-pipeline; do
   check_grep "skills/$s/SKILL.md" "^name: $s" "skill front matter: $s"
 done
 

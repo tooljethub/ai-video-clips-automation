@@ -81,7 +81,7 @@ skills/
   caption-timing/SKILL.md
   shorts-hook/SKILL.md
   stickman-shorts/ cartoon-stories/ carousel-hooks/
-  faceless-longform/ editing-judgment-qa/
+  faceless-longform/ editing-judgment-qa/ documentary-pipeline/
   locked-character-generative/ topic-to-shorts-pipeline/
   analytics-learning-loop/ channel-clone/ video-or-channel-scope/
 examples/

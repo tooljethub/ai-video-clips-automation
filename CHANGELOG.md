@@ -5,6 +5,12 @@ Format follows Keep a Changelog; versions follow Semantic Versioning.
 
 ## [Unreleased]
 
+### Added
+- `skills/documentary-pipeline` — own-words faceless documentary method:
+  scored ideas, sourced research, beat-map script, voiceover, licensed
+  assets with credits, code assembly/render, preview approval gate, and a
+  free/VPN claims verification rule (no copied third-party skill).
+
 ## [0.1.0] - 2026-12-16
 
 ### Added
