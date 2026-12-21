@@ -4,9 +4,14 @@ description: Faceless documentary video from idea to render — research, script
 ---
 # Documentary Pipeline
 
-Original ToolJet Hub method, written in our own words. Inspired by public
-faceless-documentary workflows; no third-party skill file, prompt, or code is
-copied or bundled. Use it when a documentary/explainer channel video is made.
+Original ToolJet Hub method, written in our own words. Workflow observed
+from The Radio TV's public guide, "Documentaries with free skill file"
+(https://theradiotv.net/documentaries-with-free-skill-file/, published
+2026-12-07) and the owner's shared reel; credit to that source for the
+command/file-contract pattern below. No third-party skill file, prompt,
+text, or code is copied or bundled — if the original skill ZIP is wanted,
+download it from the source page and follow its terms. Use this skill when
+a documentary/explainer channel video is made.
 
 ## Pipeline (one stage verified before the next)
 
@@ -39,6 +44,56 @@ copied or bundled. Use it when a documentary/explainer channel video is made.
    description with chapters and sources, English subtitles. QA gate:
    voice audible, numbers/dates match script, no cut text, no overlap,
    credits present, exactly once per platform.
+
+## Exact command workflow (skill-file session)
+
+For a Gemini/Claude-style task session driven by a skill file, keep the
+session state machine literal — one command per gate, verify before moving:
+
+1. **Setup** — open the assistant, use its task/execution mode (not plain
+   chat) and the strongest model available, upload the skill file, then
+   send exactly `run`. The assistant should return about ten researched
+   documentary ideas (historical robberies, wartime deception, strange
+   true events), each with a short hook.
+2. **Pick by number** — reply with the idea number only (e.g. `6`). The
+   assistant deep-researches that topic and lists source links; open the
+   sources and fact-check before scripting. Unsourced claims never enter
+   the script.
+3. **Script gate** — send `next`. The assistant asks the target length in
+   minutes; answer with a number (start with `1`). It returns a chaptered
+   outline plus the full spoken narration text. Expect roughly 1–3 minutes
+   per free render; a 5-minute render can take 25–50 minutes.
+4. **Voiceover** — paste the spoken script into the TTS studio (the source
+   workflow uses Google AI Studio's storyteller voice), preview 2–3 voices,
+   generate, download, and rename the file to exactly `vo.mp3` — lowercase,
+   no `vo.mp3.mp3`, no `Vo.mp3`. The render code looks for that exact name.
+5. **Scene/asset gate** — back in the task session, send `next` again. The
+   assistant splits visuals into (a) code-generated graphics it makes
+   itself — date/time cards, big animated numbers, typewriter labels,
+   highlighter marks — and (b) assets you supply, each with an exact
+   filename and either a search keyword (real photo) or a generation
+   prompt (AI reconstruction). A 1-minute video typically needs about
+   4 images: 2 real + 2 AI-generated. Never pass an AI image off as a real
+   archival photo, and check the licence/rights of every downloaded image
+   before use (a search result is not a licence).
+6. **Package** — rename every image character-for-character as instructed
+   (case included), use the largest resolution available, compress the
+   images into exactly `assets.zip`, confirm the archive really contains
+   them, then upload `assets.zip` **and** `vo.mp3` together. Wait for the
+   assistant's per-file verification before continuing.
+7. **Render** — send `start`. The assistant installs its rendering engine
+   and assembles the video in code (scenes, audio sync, motion graphics,
+   music). Typical wait 7–15 minutes; do not refresh or restart mid-render.
+   Download the result and watch it end to end twice before publishing.
+8. **Long videos = parts** — for a ~10-minute documentary, generate one
+   long script, split the spoken text into 4–5 segments, and run steps
+   4–7 once per segment (each part gets its own `vo.mp3` + `assets.zip`),
+   then stitch the rendered parts in a free editor. Plan parts from day
+   one; never force one long free render.
+
+Common failure: almost every mysterious render failure is a filename
+mismatch. Check `vo.mp3`, `assets.zip`, and image names character by
+character before debugging anything else.
 
 ## Free / VPN claims — verify, never assume
 

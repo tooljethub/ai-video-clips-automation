@@ -10,6 +10,12 @@ Format follows Keep a Changelog; versions follow Semantic Versioning.
   scored ideas, sourced research, beat-map script, voiceover, licensed
   assets with credits, code assembly/render, preview approval gate, and a
   free/VPN claims verification rule (no copied third-party skill).
+- `skills/documentary-pipeline` — exact skill-file session workflow added
+  from The Radio TV's public guide (attributed, own words, no copied text
+  or skill ZIP): `run` → pick idea by number → `next` (length + script) →
+  voiceover renamed `vo.mp3` → `next` (scene/asset list) → images renamed
+  exactly + `assets.zip` → upload both → `start` (engine + render), plus
+  the 4–5 parts method for long videos and filename-mismatch debugging.
 
 ## [0.1.0] - 2026-12-16
 

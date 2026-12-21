@@ -40,6 +40,13 @@ for s in clip-selection caption-timing shorts-hook stickman-shorts cartoon-stori
   check_grep "skills/$s/SKILL.md" "^name: $s" "skill front matter: $s"
 done
 
+# Documentary skill: exact command workflow + file contract + attribution
+for kw in "vo.mp3" "assets.zip" "theradiotv.net/documentaries-with-free-skill-file" "parts"; do
+  check_grep skills/documentary-pipeline/SKILL.md "$kw" "documentary skill: $kw"
+done
+check_grep skills/documentary-pipeline/SKILL.md 'send exactly `run`' "documentary skill: run command"
+check_grep skills/documentary-pipeline/SKILL.md 'send `start`' "documentary skill: start command"
+
 # Example JSON is valid
 if command -v python3 >/dev/null 2>&1; then
   if python3 -m json.tool examples/clip-plan.example.json >/dev/null 2>&1; then
