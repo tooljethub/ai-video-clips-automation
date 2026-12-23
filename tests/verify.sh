@@ -36,7 +36,7 @@ check_grep LICENSE "MIT License" "MIT licence"
 check_grep LICENSE "ToolJet Hub" "licence holder"
 
 # Skills have front matter name
-for s in clip-selection caption-timing shorts-hook stickman-shorts cartoon-stories carousel-hooks faceless-longform editing-judgment-qa locked-character-generative topic-to-shorts-pipeline analytics-learning-loop channel-clone documentary-pipeline; do
+for s in clip-selection caption-timing shorts-hook video-or-channel-scope moment-clip-pipeline documentary-pipeline; do
   check_grep "skills/$s/SKILL.md" "^name: $s" "skill front matter: $s"
 done
 
@@ -46,6 +46,23 @@ for kw in "vo.mp3" "assets.zip" "theradiotv.net/documentaries-with-free-skill-fi
 done
 check_grep skills/documentary-pipeline/SKILL.md 'send exactly `run`' "documentary skill: run command"
 check_grep skills/documentary-pipeline/SKILL.md 'send `start`' "documentary skill: start command"
+
+# Every local link in README points at a real file
+if command -v python3 >/dev/null 2>&1; then
+  if python3 - <<'PYEOF'
+import pathlib, re, sys
+text = pathlib.Path("README.md").read_text()
+broken = [u for u in re.findall(r"\[[^\]]*\]\(([^)]+)\)", text)
+          if not u.startswith(("http", "mailto:", "#"))
+          and not pathlib.Path(u.split("#")[0]).exists()]
+sys.exit(1 if broken else 0)
+PYEOF
+  then
+    echo "OK   README local links all exist"
+  else
+    echo "FAIL README has broken local links"; fail=1
+  fi
+fi
 
 # Example JSON is valid
 if command -v python3 >/dev/null 2>&1; then

@@ -5,6 +5,15 @@ Format follows Keep a Changelog; versions follow Semantic Versioning.
 
 ## [Unreleased]
 
+### Fixed
+- README layout and `tests/verify.sh` listed nine skill folders and three
+  docs that do not exist in this repository (verify.sh failed on a clean
+  clone); both now match the real files, the two broken doc links are
+  removed, every doc and skill is linked from a new "All guides and
+  skills" index, `moment-clip-pipeline` gained its missing skill front
+  matter, and verify.sh now also checks that every local README link
+  points at a real file.
+
 ### Added
 - `skills/documentary-pipeline` — own-words faceless documentary method:
   scored ideas, sourced research, beat-map script, voiceover, licensed

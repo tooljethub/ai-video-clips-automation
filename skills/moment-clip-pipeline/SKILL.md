@@ -1,3 +1,8 @@
+---
+name: moment-clip-pipeline
+description: Find the strongest moments in a long video and turn them into vertical Shorts with face-aware reframing and word-level captions. Use when clipping highlights from long-form video.
+---
+
 # Moment Clip Pipeline (original ToolJet skill)
 
 Inspiration note: the *idea* of AI moment detection, face-aware reframing,

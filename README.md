@@ -75,15 +75,20 @@ docs/
   caption-spec.md
   frame-spec.md
   publish-checklist.md     incl. exact GitHub description + topics
-  thumbnail-rotation-audit-2026-12-19.md
+  compatibility-and-growth.md
+  mistake-fix-testing-ledger.md
+  gsc-long-tail-regex-strict-rule.md
+  gsc-filters-competitor-gap-strict-rule.md
+  video-34-tricks-channel-seo-aeo-geo-2026-12-20.md
+  agent-subagent-division-no-stop-testing-2026-12-20.md
+  nonstop-testing-loop-user-language-2026-12-20.md
 skills/
   clip-selection/SKILL.md
   caption-timing/SKILL.md
   shorts-hook/SKILL.md
-  stickman-shorts/ cartoon-stories/ carousel-hooks/
-  faceless-longform/ editing-judgment-qa/ documentary-pipeline/
-  locked-character-generative/ topic-to-shorts-pipeline/
-  analytics-learning-loop/ channel-clone/ video-or-channel-scope/
+  video-or-channel-scope/SKILL.md
+  moment-clip-pipeline/SKILL.md
+  documentary-pipeline/SKILL.md
 examples/
   clip-plan.example.json   sample clip plan (fictional numbers)
 tests/
@@ -120,6 +125,26 @@ that is git-ignored.
 - It does not guarantee views, ranking, or income. Hooks and captions improve
   clarity; results remain the platform's and audience's decision.
 
+## All guides and skills
+
+Docs: [workflow](docs/workflow-long-to-shorts.md) ·
+[caption spec](docs/caption-spec.md) · [frame spec](docs/frame-spec.md) ·
+[publish checklist](docs/publish-checklist.md) ·
+[compatibility and growth](docs/compatibility-and-growth.md) ·
+[mistake-fix testing ledger](docs/mistake-fix-testing-ledger.md) ·
+[GSC long-tail regex rule](docs/gsc-long-tail-regex-strict-rule.md) ·
+[GSC filters and competitor-gap rule](docs/gsc-filters-competitor-gap-strict-rule.md) ·
+[video 34 tricks + channel SEO/AEO/GEO](docs/video-34-tricks-channel-seo-aeo-geo-2026-12-20.md) ·
+[agent/subagent division](docs/agent-subagent-division-no-stop-testing-2026-12-20.md) ·
+[nonstop testing loop](docs/nonstop-testing-loop-user-language-2026-12-20.md)
+
+Skills: [clip selection](skills/clip-selection/SKILL.md) ·
+[caption timing](skills/caption-timing/SKILL.md) ·
+[Shorts hook](skills/shorts-hook/SKILL.md) ·
+[video-or-channel scope](skills/video-or-channel-scope/SKILL.md) ·
+[moment clip pipeline](skills/moment-clip-pipeline/SKILL.md) ·
+[documentary pipeline](skills/documentary-pipeline/SKILL.md)
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE). Copyright (c) ToolJet Hub.
@@ -133,9 +158,6 @@ video seo, channel seo audit, answer-first video, question chapters, key moments
 video sitemap, thumbnail ctr, title thumbnail a b test, vidiq score, competitor
 title research, engaged views, reels safe zone, pinterest video pin seo, routing chain.
 
-- Series production method: docs/series-production-method.md
-
-- Faceless skills library: [docs/faceless-skills-library.md](docs/faceless-skills-library.md)
 - Video 34 tricks + channel SEO/AEO/GEO: [docs/video-34-tricks-channel-seo-aeo-geo-2026-12-20.md](docs/video-34-tricks-channel-seo-aeo-geo-2026-12-20.md)
 
 ## For AI Agents
